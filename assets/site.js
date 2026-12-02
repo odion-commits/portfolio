@@ -60,7 +60,7 @@ function setNav(slug){let group=['credilinq','sentinelone'].includes(slug)?'case
 
 
 /* Optional analytics: never send uploaded CSV contents, input values or campaign URLs. */
-const odionAnalyticsId=document.querySelector('meta[name="odion-ga4"]')?.content||'';
+const odionAnalyticsId=document.querySelector('meta[name="odion-ga4"]')?.content||'G-22T7LG3BCE';
 const odionAnalyticsConfigured=/^G-[A-Z0-9]+$/.test(odionAnalyticsId)&&location.protocol==='https:';
 let odionConsent='';try{odionConsent=localStorage.getItem('odion-analytics-consent')||''}catch(e){}
 let odionAnalyticsLoaded=false;
